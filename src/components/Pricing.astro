@@ -1,0 +1,68 @@
+---
+import copy from '../content/copy.json';
+const { pricing, whatsapp } = copy;
+const waLink = `https://wa.me/${whatsapp.number}?text=${encodeURIComponent(whatsapp.prefilled_message)}`;
+---
+
+<section id="pricing" class="container-x section border-t border-soft">
+  <div class="max-w-4xl mb-16 md:mb-20">
+    <div class="eyebrow mb-8">{pricing.eyebrow}</div>
+    <h2 class="h-section mb-8">
+      {pricing.heading}<span class="text-brand-accent">{pricing.heading_dot}</span>
+    </h2>
+    <p class="body-lg">{pricing.subhead}</p>
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+    {pricing.tiers.map((tier) => (
+      <article class={`flex flex-col rounded-lg p-7 transition-all duration-200 ${
+        tier.highlighted
+          ? 'bg-brand-fg text-brand-bg border-2 border-brand-accent'
+          : 'bg-white border border-brand-fg-faint hover:border-brand-fg-medium'
+      }`}>
+        {tier.highlighted && (
+          <div class="font-mono text-[10px] tracking-widest text-brand-accent mb-4">
+            ● RECOMENDADO
+          </div>
+        )}
+        <h3 class={`font-display font-bold text-2xl mb-2 ${tier.highlighted ? 'text-brand-bg' : ''}`}>
+          {tier.name}
+        </h3>
+        <p class={`text-sm mb-7 ${tier.highlighted ? 'text-brand-bg/65' : 'text-brand-fg-muted'}`}>
+          {tier.tagline}
+        </p>
+        <div class="mb-1">
+          <span class={`font-display font-bold text-4xl tracking-tighter ${tier.highlighted ? 'text-brand-bg' : ''}`}>
+            {tier.price}
+          </span>
+          <span class={`font-mono text-sm ${tier.highlighted ? 'text-brand-bg/55' : 'text-brand-fg-muted'}`}>
+            {tier.period}
+          </span>
+        </div>
+        <p class={`font-mono text-[11px] tracking-wider mb-7 ${tier.highlighted ? 'text-brand-bg/45' : 'text-brand-fg-muted'}`}>
+          {tier.setup}
+        </p>
+        <ul class={`flex flex-col gap-3 mb-8 grow ${tier.highlighted ? 'text-brand-bg/85' : 'text-brand-fg-soft'}`}>
+          {tier.features.map((feature) => (
+            <li class="flex gap-3 text-sm leading-relaxed">
+              <span class="text-brand-accent shrink-0">→</span>
+              <span>{feature}</span>
+            </li>
+          ))}
+        </ul>
+        <a
+          href={waLink}
+          target="_blank"
+          rel="noopener"
+          class={`text-center font-mono text-xs tracking-widest py-3 rounded-md transition-colors ${
+            tier.highlighted
+              ? 'bg-brand-accent text-brand-bg hover:bg-brand-bg hover:text-brand-fg'
+              : 'border border-brand-fg-medium text-brand-fg hover:bg-brand-fg hover:text-brand-bg'
+          }`}
+        >
+          QUERO ESSE →
+        </a>
+      </article>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" role="img" aria-label="TatamIA logo">
+  <title>TatamIA</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&amp;display=swap');
+      .wordmark { font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; }
+    </style>
+  </defs>
+  <text x="0" y="78" class="wordmark" font-size="92" fill="#141414" letter-spacing="-3.5">Tatam<tspan fill="#D63838">IA</tspan><tspan fill="#D63838" font-size="50">.</tspan></text>
+</svg>

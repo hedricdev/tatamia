@@ -1,0 +1,30 @@
+---
+import copy from '../content/copy.json';
+const { faq } = copy;
+---
+
+<section id="faq" class="container-x section border-t border-soft">
+  <div class="max-w-4xl mb-16 md:mb-20">
+    <div class="eyebrow mb-8">{faq.eyebrow}</div>
+    <h2 class="h-section">
+      {faq.heading}<span class="text-brand-accent">.</span>
+    </h2>
+  </div>
+
+  <div class="max-w-4xl">
+    {faq.items.map((item, i) => (
+      <details class="group border-b border-soft py-7 first:border-t">
+        <summary class="cursor-pointer flex items-start gap-6 list-none">
+          <span class="font-mono text-xs tracking-widest text-brand-accent pt-1.5 shrink-0">
+            {String(i + 1).padStart(2, '0')}
+          </span>
+          <h3 class="h-sub flex-1 group-open:text-brand-fg">{item.q}</h3>
+          <span class="font-mono text-xl text-brand-accent group-open:rotate-45 transition-transform shrink-0 pt-1">
+            +
+          </span>
+        </summary>
+        <p class="body-lg mt-5 pl-10 md:pl-14">{item.a}</p>
+      </details>
+    ))}
+  </div>
+</section>

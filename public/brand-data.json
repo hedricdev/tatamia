@@ -1,0 +1,78 @@
+{
+  "brand": {
+    "name": "TatamIA",
+    "name_typographic_treatment": "Tatam in default, IA in red accent",
+    "tagline_short": "Atendimento 24h para o seu negócio",
+    "tagline_category": "Automação com Inteligência Artificial para o seu negócio",
+    "headline_primary": "Pare de responder o seu WhatsApp manualmente.",
+    "headline_secondary": "A TatamIA resolve isso pra você.",
+    "signature_expression": "Faixa preta em automação",
+    "category": "Recepcionista digital / Automação WhatsApp para combat sports",
+    "niche": "Combat sports (BJJ, Muay Thai, Boxe, MMA)",
+    "domain": "tatamia.com.br"
+  },
+  "colors": {
+    "primary": {
+      "name": "Preto operação",
+      "hex": "#141414",
+      "oklch": "oklch(0.16 0 0)",
+      "role": "Dominant. Backgrounds of impact, headlines on light background"
+    },
+    "accent": {
+      "name": "Vermelho sinal",
+      "hex": "#D63838",
+      "oklch": "oklch(0.58 0.21 27)",
+      "role": "Exclusive accent. IA in logo, status, indicators, tension points. MAX 10% of composition."
+    },
+    "neutral": {
+      "name": "Off white",
+      "hex": "#F8F8F6",
+      "oklch": "oklch(0.98 0 0)",
+      "role": "Default background. Not pure white — slight warm-neutral bias"
+    }
+  },
+  "typography": {
+    "display": {
+      "family": "Bricolage Grotesque",
+      "source": "Google Fonts",
+      "license": "OFL (free, open source)",
+      "weights": [400, 500, 700, 800],
+      "designer": "Mathieu Triay",
+      "url": "https://fonts.google.com/specimen/Bricolage+Grotesque"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "source": "Google Fonts",
+      "license": "OFL (free, open source)",
+      "weights": [400, 500, 700],
+      "designer": "JetBrains",
+      "url": "https://fonts.google.com/specimen/JetBrains+Mono"
+    }
+  },
+  "voice": {
+    "archetype_primary": "Hero (operário, não épico)",
+    "archetype_secondary": "Sage (prático, não acadêmico)",
+    "adjectives_yes": ["Direta", "Sem firula", "Suja a bota"],
+    "adjectives_no": ["Fofa-empolgada", "Postureira", "Distante"],
+    "tone_register": "Tipo 1 — profissional direto (não casual, não corporativo distante)",
+    "principle": "Autoridade pela tensão observada, não pelo volume"
+  },
+  "aesthetic": {
+    "name": "Tech Editorial",
+    "inspiration": ["linear.app", "ramp.com", "stripe.com"],
+    "description": "Modo claro com toques estratégicos de escuro. Tipografia editorial moderna (não brutalist). Acento de cor pontual, nunca dominante. Mono para dados, sans para resto. Espaço respira."
+  },
+  "editorial_rules": {
+    "no_fake_numbers": "Nunca usar números inventados em material de marca. Espaço deixado em branco até números reais existirem.",
+    "sell_category_not_metrics": "Hero, taglines, posts vendem a solução/categoria, não números de tração.",
+    "red_max_coverage": "Vermelho #D63838 nunca passa de 10% da composição visual.",
+    "forbidden_vocabulary": [
+      "revolucione", "transforme", "potencialize", "eleve", "escale",
+      "mudança de vida", "próximo nível", "jornada", "transformação digital",
+      "solução", "ferramenta", "plataforma", "omnichannel", "end-to-end",
+      "seria possível", "ficaria agradecido", "pedimos desculpas",
+      "revolucionário", "disruptivo", "IA inteligente", "vanguarda",
+      "🚀", "✨", "🎉", "💯", "🔥"
+    ]
+  }
+}

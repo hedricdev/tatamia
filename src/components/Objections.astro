@@ -1,0 +1,30 @@
+---
+import copy from '../content/copy.json';
+const { objections } = copy;
+---
+
+<section class="container-x section border-t border-soft">
+  <div class="max-w-4xl mb-16 md:mb-20">
+    <div class="eyebrow mb-8">{objections.eyebrow}</div>
+    <h2 class="h-section">
+      {objections.heading}<span class="text-brand-accent">{objections.heading_dot}</span>
+    </h2>
+  </div>
+
+  <div class="space-y-12 md:space-y-16">
+    {objections.items.map((item) => (
+      <article class="grid md:grid-cols-12 gap-6 md:gap-12 pb-12 md:pb-16 border-b border-soft last:border-b-0 last:pb-0">
+        <div class="md:col-span-5">
+          <h3 class="h-sub text-brand-fg">
+            {item.objection}
+          </h3>
+        </div>
+        <div class="md:col-span-7">
+          <p class="body-lg">
+            {item.response}
+          </p>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>

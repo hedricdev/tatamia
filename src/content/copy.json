@@ -1,0 +1,300 @@
+{
+  "brand": {
+    "name": "TatamIA",
+    "tagline": "Atendimento 24h para o seu negócio",
+    "signature": "Faixa preta em automação",
+    "domain": "tatamia.com.br",
+    "parent": "Asynnc"
+  },
+  "site": {
+    "title": "TatamIA · Atendimento 24h para a sua academia",
+    "description": "Pare de responder o WhatsApp da sua academia manualmente. A TatamIA atende, agenda, recupera e converte 24 horas por dia.",
+    "og_alt": "TatamIA — Atendimento 24h para o seu negócio"
+  },
+  "whatsapp": {
+    "number": "5511900000000",
+    "prefilled_message": "Oi, sou dono de academia e quero entender como a TatamIA funciona.",
+    "label": "Falar no WhatsApp",
+    "indicator": "Resposta em segundos"
+  },
+  "hero": {
+    "eyebrow": "Recepcionista digital para combat sports",
+    "headline_part_1": "Nunca mais perca matrícula porque a recepção demorou pra responder",
+    "headline_dot": ".",
+    "subhead": "A TatamIA atende, agenda, recupera e converte 24 horas por dia — na voz da sua academia."
+  },
+  "whatsapp_mockup": {
+    "contact_name": "Sua Academia",
+    "messages": [
+      {
+        "from": "lead",
+        "time": "15:42",
+        "text": "oi! vi vcs no instagram, queria saber dos planos de jiu-jitsu",
+        "delay": 0
+      },
+      {
+        "from": "them",
+        "time": "15:42",
+        "text": "Oi! Que bom que chegou 🥋<br><br>Os planos pra Jiu-Jitsu:<br><br>→ Mensal — R$ 290<br>→ Trimestral — R$ 260/mês<br>→ Anual — R$ 220/mês<br><br>Todos com aulas ilimitadas. Quer fazer uma experimental gratuita antes?",
+        "delay": 1400
+      },
+      {
+        "from": "lead",
+        "time": "15:45",
+        "text": "posso fechar direto no anual mesmo. como faço o pagamento?",
+        "delay": 2200
+      },
+      {
+        "from": "them",
+        "time": "15:45",
+        "text": "Boa! Te passo as opções:<br><br>→ PIX à vista (12% off → R$ 2.323)<br>→ Cartão em até 12x de R$ 220<br>→ Boleto mensal R$ 220<br><br>Qual prefere?",
+        "delay": 1500
+      },
+      {
+        "from": "lead",
+        "time": "15:48",
+        "text": "pix",
+        "delay": 2000
+      },
+      {
+        "from": "them",
+        "time": "15:48",
+        "text": "Perfeito. Gerando o QR Code agora.<br><br>Enquanto isso, me passa seu nome completo e CPF pra eu já cadastrar você?",
+        "delay": 1400
+      }
+    ]
+  },
+  "problem": {
+    "eyebrow": "O problema",
+    "heading_part_1": "Sua recepção atende WhatsApp",
+    "heading_part_2": " quando devia estar vendendo",
+    "heading_dot": ".",
+    "body": "A pessoa que você contratou pra cuidar do balcão da academia passa o dia respondendo \"qual o valor\", \"que horas tem aula\", \"vocês têm vaga\". Cada mensagem custa atenção. Cada lead esperando 30 minutos pra responder é uma matrícula que escapou pro concorrente que respondeu em 30 segundos.",
+    "bullets": [
+      "Lead que chega de madrugada espera até de manhã — e some.",
+      "Recepcionista atende 3 conversas ao mesmo tempo e perde o fio em todas.",
+      "Aluno tira dúvida no sábado, ninguém vê, segunda já desistiu.",
+      "Aula experimental aconteceu, ninguém deu follow-up. Mais um perdido."
+    ]
+  },
+  "agitate": {
+    "eyebrow": "Onde o lead escapa",
+    "heading": "Quatro momentos onde a sua academia já está perdendo matrícula",
+    "moments": [
+      {
+        "num": "01",
+        "time": "00H — 07H",
+        "title": "Madrugada",
+        "body": "Lead curioso pesquisa academia depois do trabalho. Manda mensagem 23h47. Recepção responde 8h da manhã. Aluno já fechou em outra."
+      },
+      {
+        "num": "02",
+        "time": "FIM DE SEMANA",
+        "title": "Sábado e domingo",
+        "body": "Recepção descansa. Ninguém atende. Segunda chega com 14 mensagens não respondidas. Você responde \"oi, tudo bem?\" — metade já não responde mais."
+      },
+      {
+        "num": "03",
+        "time": "HORÁRIO DE PICO",
+        "title": "Recepcionista atarefada",
+        "body": "Aluno presente quer pagar mensalidade. Lead novo manda mensagem perguntando valor. Recepcionista escolhe atender quem tá na frente. Lead espera 40 minutos. Some."
+      },
+      {
+        "num": "04",
+        "time": "PÓS AULA EXPERIMENTAL",
+        "title": "Sem follow-up",
+        "body": "Aluno fez aula grátis. Adorou. Ninguém perguntou o que achou. Ninguém ofereceu plano. Ele \"vai pensar\". E pensa em outra academia."
+      }
+    ]
+  },
+  "solution": {
+    "eyebrow": "A solução",
+    "heading_part_1": "Uma recepcionista digital que não dorme, não cansa, não erra de humor",
+    "heading_dot": ".",
+    "subhead": "A TatamIA conecta no WhatsApp atual da sua academia e responde como sua recepcionista — só que 24 horas por dia, em segundos, na voz que vocês construíram.",
+    "capabilities": [
+      {
+        "label": "RESPONDE",
+        "title": "Atende em segundos",
+        "body": "Cada mensagem recebe resposta em menos de 10 segundos. Sem fila, sem espera, sem \"vou verificar e já volto\"."
+      },
+      {
+        "label": "AGENDA",
+        "title": "Marca aula experimental sozinha",
+        "body": "Lead pergunta \"posso fazer uma aula?\". A TatamIA confirma horário, registra no sistema, manda lembrete. Recepção só vê o aluno chegando."
+      },
+      {
+        "label": "RECUPERA",
+        "title": "Volta atrás de quem sumiu",
+        "body": "Lead que não respondeu nos últimos 7 dias recebe uma mensagem na hora certa, com o tom certo. Não invasivo. Estratégico."
+      },
+      {
+        "label": "CONVERTE",
+        "title": "Faz follow-up da aula experimental",
+        "body": "Aluno fez aula? A TatamIA pergunta o que achou, apresenta plano, agenda próxima visita. Não deixa esfriar."
+      }
+    ]
+  },
+  "how_it_works": {
+    "eyebrow": "Como funciona",
+    "heading": "Três etapas. Cinco a dez dias do contato até a operação rodando",
+    "heading_dot": ".",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Diagnóstico no WhatsApp",
+        "body": "A gente conversa, entende sua academia, vê seu fluxo atual e mapeia onde o lead está escapando. Sem reunião agendada, sem PPT. Conversa direta no WhatsApp."
+      },
+      {
+        "num": "02",
+        "title": "Treinamento com a sua voz",
+        "body": "A TatamIA aprende como vocês falam. Tom, expressões, regras da casa. Conectamos ao número atual da sua academia (sem trocar de número, sem migrar nada)."
+      },
+      {
+        "num": "03",
+        "title": "Vai pro ar e aprende rodando",
+        "body": "Em 5 a 10 dias está respondendo. Você vê tudo em tempo real, ajusta o que quiser, e a TatamIA continua melhorando com cada conversa real."
+      }
+    ]
+  },
+  "objections": {
+    "eyebrow": "As perguntas que você está fazendo agora",
+    "heading": "O que provavelmente está te travando",
+    "heading_dot": ".",
+    "items": [
+      {
+        "objection": "\"E se responder errado e estragar minha reputação?\"",
+        "response": "A TatamIA não inventa resposta — ela é treinada com as regras da sua academia. Quando não sabe algo (ex: condição especial, caso fora do padrão), escala pra você antes de responder. Você revisa as primeiras 48h de operação antes de soltar 100%."
+      },
+      {
+        "objection": "\"Aluno odeia falar com robô — vai parecer artificial.\"",
+        "response": "A maioria dos donos que testou descobre que aluno não percebe. A TatamIA é treinada na sua voz, usa as expressões da sua academia, mantém o ritmo de conversa humano. Não tem menu de opções, não tem \"digite 1\". É conversa."
+      },
+      {
+        "objection": "\"Minha recepcionista já dá conta do atendimento.\"",
+        "response": "Talvez dê — entre 8h e 18h, quando ela está disponível, sem interrupção. Pergunta diferente: ela dá conta dos leads que chegam às 23h, no sábado, e enquanto ela atende o aluno presente? Esses são os leads que a TatamIA pega. Sua recepcionista continua fazendo o trabalho dela — agora com tempo pra vender, não só responder."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pacotes",
+    "heading": "Modular. Você escolhe o que vai automatizar primeiro",
+    "heading_dot": ".",
+    "subhead": "Comece pelo Recepção (a base) e adicione módulos conforme a academia cresce. Cancele quando quiser.",
+    "tiers": [
+      {
+        "name": "Recepção",
+        "tagline": "A base — sempre",
+        "price": "R$ 500",
+        "period": "/mês",
+        "setup": "Setup R$ 300 a R$ 500",
+        "features": [
+          "Atende WhatsApp 24h",
+          "Responde dúvidas frequentes",
+          "Agenda aula experimental",
+          "Treinada com a voz da academia"
+        ],
+        "highlighted": false
+      },
+      {
+        "name": "Pegador",
+        "tagline": "Recepção + recuperação de lead",
+        "price": "+ R$ 300",
+        "period": "/mês",
+        "setup": "(soma ao Recepção)",
+        "features": [
+          "Tudo do Recepção",
+          "Recupera lead silencioso (7d+)",
+          "Cadência de follow-up automática",
+          "Tom não invasivo, estratégico"
+        ],
+        "highlighted": false
+      },
+      {
+        "name": "Conversor",
+        "tagline": "Recepção + pós aula experimental",
+        "price": "+ R$ 300",
+        "period": "/mês",
+        "setup": "(soma ao Recepção)",
+        "features": [
+          "Tudo do Recepção",
+          "Follow-up após aula experimental",
+          "Apresenta plano no momento certo",
+          "Agenda próxima visita"
+        ],
+        "highlighted": false
+      },
+      {
+        "name": "Combo completo",
+        "tagline": "Os três módulos juntos",
+        "price": "R$ 900",
+        "period": "/mês",
+        "setup": "Setup R$ 300 a R$ 500",
+        "features": [
+          "Recepção + Pegador + Conversor",
+          "Funil de WhatsApp completo",
+          "Você não precisa decidir nada",
+          "Funciona o dia inteiro"
+        ],
+        "highlighted": true
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Perguntas que aparecem antes de fechar",
+    "items": [
+      {
+        "q": "Quanto custa, no fim das contas?",
+        "a": "O pacote base (Recepção) é R$ 500/mês mais setup de R$ 300 a R$ 500 (cobrado uma vez). O Combo completo é R$ 900/mês. Sem fidelidade. Cancela quando quiser, sem multa."
+      },
+      {
+        "q": "E se vocês sumirem? Eu fico sem nada?",
+        "a": "Justo. A TatamIA é uma sub-marca da Asynnc (asynnc.com.br) — minha empresa principal, fundada e operada por mim direto. Nenhuma rodada de investimento, nenhum compromisso com terceiro. Se eu parar, te aviso com antecedência e te devolvo o fluxo do WhatsApp do jeito que estava. Você não fica refém."
+      },
+      {
+        "q": "Preciso trocar de número de WhatsApp?",
+        "a": "Não. A TatamIA conecta no número que a sua academia já usa. Aluno antigo não percebe diferença na hora de mandar mensagem. Só passa a receber resposta mais rápido."
+      },
+      {
+        "q": "Quanto tempo leva pra começar a funcionar?",
+        "a": "Entre 5 e 10 dias do primeiro contato até estar respondendo. A maior parte do tempo é o treinamento na voz da sua academia — quanto mais informação você passa, mais rápido fica boa."
+      },
+      {
+        "q": "Funciona pra qualquer modalidade de combat sport?",
+        "a": "Sim. A TatamIA foi desenhada pensando em BJJ, Muay Thai, Boxe e MMA — modalidades onde o ticket médio de aluno é alto e cada matrícula importa. Se sua academia trabalha com mais de uma modalidade ao mesmo tempo, a TatamIA sabe diferenciar."
+      },
+      {
+        "q": "Posso ver a TatamIA respondendo antes de fechar?",
+        "a": "Pode — e essa é a melhor demo possível. Manda mensagem pelo WhatsApp daqui. Quem responde é a TatamIA. Você vai ver exatamente como funciona."
+      }
+    ]
+  },
+  "final_cta": {
+    "eyebrow": "Hora de testar",
+    "heading_part_1": "Manda uma mensagem agora",
+    "heading_dot": ".",
+    "subhead": "Quem responde é a TatamIA. Você testa o produto e a gente fala depois.",
+    "secondary_text": "Prefere e-mail? oi@tatamia.com.br"
+  },
+  "footer": {
+    "tagline": "Atendimento 24h para o seu negócio",
+    "columns": [
+      {
+        "heading": "Marca",
+        "links": [
+          { "text": "Como funciona", "href": "#how-it-works" },
+          { "text": "Pacotes", "href": "#pricing" },
+          { "text": "Perguntas frequentes", "href": "#faq" }
+        ]
+      },
+      {
+        "heading": "Empresa",
+        "links": [
+          { "text": "Asynnc (empresa-mãe)", "href": "https://asynnc.com.br", "external": true }
+        ]
+      }
+    ],
+    "copyright": "© 2026 TatamIA · Operada pela Asynnc"
+  }
+}

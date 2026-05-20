@@ -1,0 +1,27 @@
+---
+import copy from '../content/copy.json';
+const { agitate } = copy;
+---
+
+<section class="container-x section border-t border-soft">
+  <div class="eyebrow mb-8">{agitate.eyebrow}</div>
+
+  <h2 class="h-section mb-16 md:mb-20 max-w-4xl">
+    {agitate.heading}<span class="text-brand-accent">.</span>
+  </h2>
+
+  <div class="grid md:grid-cols-2 gap-x-12 gap-y-16">
+    {agitate.moments.map((moment) => (
+      <article class="flex flex-col gap-5 max-w-prose">
+        <div class="flex items-baseline gap-5 pb-4 border-b border-soft">
+          <span class="font-mono text-xs tracking-widest text-brand-accent">
+            {moment.num}
+          </span>
+          <span class="caption-mono">{moment.time}</span>
+        </div>
+        <h3 class="h-sub">{moment.title}</h3>
+        <p class="body">{moment.body}</p>
+      </article>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,33 @@
+---
+import copy from '../content/copy.json';
+const { problem } = copy;
+---
+
+<section id="problem" class="dark-block">
+  <div class="container-x section">
+    <div class="caption-mono eyebrow mb-8 text-brand-accent">
+      <span class="!text-brand-accent">{problem.eyebrow.toUpperCase()}</span>
+    </div>
+
+    <h2 class="h-section text-brand-bg mb-12 max-w-4xl">
+      {problem.heading_part_1}<span class="text-brand-accent">{problem.heading_part_2}</span><span class="text-brand-accent">{problem.heading_dot}</span>
+    </h2>
+
+    <p class="body-lg text-brand-bg/75 mb-14 max-w-3xl">
+      {problem.body}
+    </p>
+
+    <ul class="space-y-5 max-w-3xl">
+      {problem.bullets.map((bullet, i) => (
+        <li class="flex gap-4 md:gap-6 items-start">
+          <span class="font-mono text-xs text-brand-accent tracking-widest pt-1.5 shrink-0">
+            {String(i + 1).padStart(2, '0')}
+          </span>
+          <span class="text-brand-bg/85 text-base md:text-lg leading-relaxed">
+            {bullet}
+          </span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

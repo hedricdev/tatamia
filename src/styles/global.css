@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Brand fonts via Google Fonts */
+  @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-brand-bg text-brand-fg font-sans;
+    line-height: 1.5;
+  }
+
+  /* Focus ring */
+  *:focus-visible {
+    @apply outline-2 outline-offset-4 outline-brand-accent rounded-sm;
+  }
+
+  /* Selection */
+  ::selection {
+    @apply bg-brand-accent text-brand-bg;
+  }
+
+  /* Reset heading defaults */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  /* Container */
+  .container-x {
+    @apply mx-auto max-w-7xl px-6 lg:px-12;
+  }
+  .container-narrow {
+    @apply mx-auto max-w-4xl px-6 lg:px-12;
+  }
+
+  /* Eyebrow label (status indicator style) */
+  .eyebrow {
+    @apply font-mono text-[11px] tracking-widest text-brand-fg-muted uppercase inline-flex items-center gap-2.5;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply w-1.5 h-1.5 bg-brand-accent rounded-full;
+    animation: pulse-dot 2s infinite;
+  }
+  .eyebrow.no-dot::before { content: none; }
+
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  /* Primary CTA button — WhatsApp */
+  .btn-whatsapp {
+    @apply inline-flex items-center gap-3 bg-brand-fg text-brand-bg
+           px-7 py-4 font-medium text-base
+           rounded-md transition-all duration-200
+           hover:bg-brand-accent;
+  }
+  .btn-whatsapp svg { @apply w-5 h-5; }
+
+  /* Secondary CTA */
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 border border-brand-fg-medium
+           px-6 py-3 font-medium text-sm
+           rounded-md transition-all duration-200
+           hover:border-brand-fg hover:bg-brand-fg hover:text-brand-bg;
+  }
+
+  /* Headline display */
+  .h-display {
+    @apply font-display font-bold text-hero leading-none tracking-tightest;
+  }
+  .h-display .red {
+    @apply text-brand-accent;
+  }
+
+  /* Section heading */
+  .h-section {
+    @apply font-display font-bold text-4xl md:text-5xl lg:text-6xl
+           leading-[1.05] tracking-tighter;
+  }
+  .h-section .red { @apply text-brand-accent; }
+
+  /* Sub-section */
+  .h-sub {
+    @apply font-display font-bold text-2xl md:text-3xl
+           leading-tight tracking-tight;
+  }
+
+  /* Body large */
+  .body-lg {
+    @apply text-lg md:text-xl text-brand-fg-soft leading-relaxed max-w-prose;
+  }
+
+  /* Body */
+  .body {
+    @apply text-base text-brand-fg-soft leading-relaxed max-w-prose;
+  }
+
+  /* Mono caption */
+  .caption-mono {
+    @apply font-mono text-xs tracking-widest text-brand-fg-muted uppercase;
+  }
+
+  /* Section spacing */
+  .section {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+  .section-tight {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+
+  /* Border separator */
+  .border-soft {
+    @apply border-brand-fg-faint;
+  }
+
+  /* Dark block — used in strategic moments */
+  .dark-block {
+    @apply bg-brand-fg text-brand-bg;
+  }
+  .dark-block .caption-mono {
+    @apply text-brand-bg/55;
+  }
+  .dark-block .body-lg, .dark-block .body {
+    @apply text-brand-bg/75;
+  }
+
+  /* Card */
+  .card {
+    @apply bg-white border border-brand-fg-faint rounded-lg p-8
+           transition-all duration-200
+           hover:border-brand-fg-medium;
+  }
+  .card-dark {
+    @apply bg-brand-fg text-brand-bg border-transparent rounded-lg p-8;
+  }
+
+  /* WhatsApp icon helper */
+  .icon-whatsapp {
+    @apply w-5 h-5 inline-block;
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+}

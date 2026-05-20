@@ -1,0 +1,464 @@
+---
+import copy from '../content/copy.json';
+const { whatsapp_mockup } = copy;
+---
+
+<div class="wa-phone-container">
+  <!-- Phone frame -->
+  <div class="wa-phone">
+    <!-- Notch -->
+    <div class="wa-notch"></div>
+
+    <!-- WhatsApp header -->
+    <div class="wa-header">
+      <button class="wa-back" aria-label="Voltar">‹</button>
+      <div class="wa-avatar">
+        <span class="wa-avatar-text">SA</span>
+      </div>
+      <div class="wa-contact">
+        <div class="wa-contact-name">{whatsapp_mockup.contact_name}</div>
+        <div class="wa-contact-status">
+          <span class="wa-typing" data-state="online">online</span>
+        </div>
+      </div>
+      <div class="wa-icons" aria-hidden="true">
+        <span class="wa-icon">📹</span>
+        <span class="wa-icon">📞</span>
+      </div>
+    </div>
+
+    <!-- Chat area -->
+    <div class="wa-chat" id="wa-chat">
+      <div class="wa-date-label">
+        <span>HOJE</span>
+      </div>
+
+      {whatsapp_mockup.messages.map((msg, i) => (
+        <div
+          class={`wa-msg wa-msg-${msg.from}`}
+          data-index={i}
+          data-delay={msg.delay}
+          style="opacity: 0;"
+        >
+          <div class="wa-bubble">
+            <p set:html={msg.text} />
+            <div class="wa-meta">
+              <span class="wa-time">{msg.time}</span>
+              {msg.from === 'them' && (
+                <span class="wa-check" aria-label="Lida">✓✓</span>
+              )}
+            </div>
+          </div>
+        </div>
+      ))}
+
+      <!-- Typing indicator (shown at end) -->
+      <div class="wa-typing-bubble" id="wa-typing-bubble" style="opacity: 0;">
+        <div class="wa-bubble wa-bubble-typing">
+          <div class="wa-typing-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Input bar (decorative) -->
+    <div class="wa-input">
+      <div class="wa-input-field">Mensagem</div>
+      <button class="wa-input-send" aria-label="Enviar">🎤</button>
+    </div>
+  </div>
+
+  <!-- Annotation -->
+  <div class="wa-annotation">
+    <span class="wa-annotation-dot"></span>
+    <span>DEMO · CONVERSA REAL ACONTECENDO ENTRE LEAD E TATAMIA</span>
+  </div>
+</div>
+
+<style>
+  /* ===== PHONE CONTAINER ===== */
+  .wa-phone-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  /* ===== PHONE FRAME ===== */
+  .wa-phone {
+    width: 100%;
+    aspect-ratio: 9 / 19;
+    background: #0b141a;
+    border-radius: 40px;
+    padding: 12px;
+    box-shadow:
+      0 1px 3px rgba(20, 20, 20, 0.08),
+      0 12px 24px rgba(20, 20, 20, 0.12),
+      0 32px 64px rgba(20, 20, 20, 0.18);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(20, 20, 20, 0.6);
+  }
+
+  /* Notch */
+  .wa-notch {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 110px;
+    height: 22px;
+    background: #0b141a;
+    border-radius: 0 0 14px 14px;
+    z-index: 10;
+  }
+
+  /* ===== HEADER ===== */
+  .wa-header {
+    background: #1f2c33;
+    color: #e9edef;
+    padding: 28px 12px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 30px 30px 0 0;
+  }
+  .wa-back {
+    background: transparent;
+    border: none;
+    color: #e9edef;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 4px;
+    opacity: 0.7;
+  }
+  .wa-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #141414, #2a2a2a);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border: 1px solid rgba(248, 248, 246, 0.1);
+  }
+  .wa-avatar-text {
+    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: #D63838;
+    letter-spacing: -0.5px;
+  }
+  .wa-contact {
+    flex: 1;
+    min-width: 0;
+  }
+  .wa-contact-name {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #e9edef;
+  }
+  .wa-contact-status {
+    font-size: 10px;
+    color: #aebac1;
+    margin-top: 2px;
+  }
+  .wa-typing {
+    transition: color 200ms;
+  }
+  .wa-typing[data-state="typing"] {
+    color: #25d366;
+    font-style: italic;
+  }
+  .wa-icons {
+    display: flex;
+    gap: 14px;
+    color: #aebac1;
+    font-size: 14px;
+    opacity: 0.7;
+  }
+  .wa-icon {
+    cursor: pointer;
+  }
+
+  /* ===== CHAT AREA ===== */
+  .wa-chat {
+    flex: 1;
+    background: #0b141a;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='%23182229' fill-opacity='0.5'%3E%3Cpath d='M0 0h20v20H0V0zm20 20h20v20H20V20z'/%3E%3C/g%3E%3C/svg%3E");
+    padding: 12px 10px 10px;
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    position: relative;
+  }
+
+  /* Soft fade at top */
+  .wa-chat::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 14px;
+    background: linear-gradient(to bottom, #0b141a, transparent);
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .wa-date-label {
+    text-align: center;
+    margin: 8px 0 10px;
+  }
+  .wa-date-label span {
+    display: inline-block;
+    background: #1f2c33;
+    color: #aebac1;
+    font-size: 10px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    letter-spacing: 1px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* ===== MESSAGES ===== */
+  .wa-msg {
+    display: flex;
+    max-width: 85%;
+    transition: opacity 300ms ease-out, transform 300ms ease-out;
+    transform: translateY(8px);
+  }
+  .wa-msg.wa-visible {
+    opacity: 1 !important;
+    transform: translateY(0);
+  }
+  .wa-msg-them {
+    align-self: flex-end;
+  }
+  .wa-msg-lead {
+    align-self: flex-start;
+  }
+
+  .wa-bubble {
+    padding: 7px 10px 5px;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.13);
+  }
+  .wa-msg-them .wa-bubble {
+    background: #005c4b;
+    color: #e9edef;
+    border-top-right-radius: 0;
+  }
+  .wa-msg-lead .wa-bubble {
+    background: #1f2c33;
+    color: #e9edef;
+    border-top-left-radius: 0;
+  }
+
+  .wa-bubble p {
+    font-size: 13px;
+    line-height: 1.42;
+    margin: 0;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+  }
+
+  .wa-meta {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 4px;
+    margin-top: 2px;
+    font-size: 9px;
+    color: rgba(233, 237, 239, 0.55);
+  }
+  .wa-check {
+    color: #53bdeb;
+    font-size: 10px;
+    letter-spacing: -2px;
+  }
+
+  /* Typing bubble */
+  .wa-typing-bubble {
+    display: flex;
+    align-self: flex-end;
+    max-width: 85%;
+    transition: opacity 300ms ease-out;
+  }
+  .wa-bubble-typing {
+    background: #005c4b;
+    border-top-right-radius: 0;
+    padding: 11px 14px;
+  }
+  .wa-typing-dots {
+    display: flex;
+    gap: 4px;
+  }
+  .wa-typing-dots span {
+    width: 6px;
+    height: 6px;
+    background: rgba(233, 237, 239, 0.6);
+    border-radius: 50%;
+    animation: wa-typing-bounce 1.4s infinite;
+  }
+  .wa-typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+  .wa-typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+  @keyframes wa-typing-bounce {
+    0%, 60%, 100% { transform: translateY(0); opacity: 0.6; }
+    30% { transform: translateY(-4px); opacity: 1; }
+  }
+
+  /* ===== INPUT BAR ===== */
+  .wa-input {
+    background: #1f2c33;
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 0 0 30px 30px;
+  }
+  .wa-input-field {
+    flex: 1;
+    background: #2a3942;
+    color: #aebac1;
+    padding: 8px 12px;
+    border-radius: 18px;
+    font-size: 12px;
+  }
+  .wa-input-send {
+    width: 36px;
+    height: 36px;
+    background: #00a884;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+  }
+
+  /* ===== ANNOTATION ===== */
+  .wa-annotation {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: rgba(20, 20, 20, 0.55);
+    text-align: center;
+    padding: 0 16px;
+  }
+  .wa-annotation-dot {
+    width: 5px;
+    height: 5px;
+    background: #D63838;
+    border-radius: 50%;
+    animation: wa-pulse-soft 2s infinite;
+    flex-shrink: 0;
+  }
+
+  @keyframes wa-pulse-soft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 768px) {
+    .wa-phone-container {
+      max-width: 320px;
+    }
+    .wa-bubble p {
+      font-size: 12px;
+    }
+  }
+</style>
+
+<script>
+  // Animação progressiva das mensagens
+  function initWhatsAppAnimation() {
+    const container = document.querySelector('.wa-phone-container');
+    if (!container) return;
+
+    const messages = container.querySelectorAll('.wa-msg');
+    const typingBubble = container.querySelector('#wa-typing-bubble') as HTMLElement | null;
+    const typingStatus = container.querySelector('.wa-typing') as HTMLElement | null;
+    const chat = container.querySelector('#wa-chat');
+
+    let cumulativeDelay = 600;
+
+    // Show messages progressively
+    messages.forEach((msg) => {
+      const delay = parseInt(msg.getAttribute('data-delay') || '1200', 10);
+      cumulativeDelay += delay;
+
+      setTimeout(() => {
+        // Mark as typing if "them" (academy) message is next
+        if (msg.classList.contains('wa-msg-them') && typingStatus) {
+          typingStatus.setAttribute('data-state', 'typing');
+          typingStatus.textContent = 'digitando…';
+        }
+
+        // Small delay for "typing → message"
+        const typingDelay = msg.classList.contains('wa-msg-them') ? 700 : 0;
+
+        setTimeout(() => {
+          msg.classList.add('wa-visible');
+          if (typingStatus) {
+            typingStatus.setAttribute('data-state', 'online');
+            typingStatus.textContent = 'online';
+          }
+
+          // Auto-scroll within chat
+          if (chat) {
+            chat.scrollTop = chat.scrollHeight;
+          }
+        }, typingDelay);
+      }, cumulativeDelay);
+    });
+
+    // Show typing bubble at the end (loops)
+    const finalDelay = cumulativeDelay + 1500;
+    setTimeout(() => {
+      if (typingBubble) {
+        typingBubble.style.opacity = '1';
+        if (typingStatus) {
+          typingStatus.setAttribute('data-state', 'typing');
+          typingStatus.textContent = 'digitando…';
+        }
+        if (chat) chat.scrollTop = chat.scrollHeight;
+      }
+    }, finalDelay);
+
+    // Restart animation periodically
+    const totalCycle = finalDelay + 4000;
+    setTimeout(() => {
+      // Restart only if visible
+      if (container.getBoundingClientRect().top < window.innerHeight) {
+        messages.forEach((msg) => msg.classList.remove('wa-visible'));
+        if (typingBubble) typingBubble.style.opacity = '0';
+        initWhatsAppAnimation();
+      }
+    }, totalCycle);
+  }
+
+  // Start when DOM ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initWhatsAppAnimation);
+  } else {
+    initWhatsAppAnimation();
+  }
+</script>

@@ -1,0 +1,49 @@
+---
+import copy from '../content/copy.json';
+const { footer, brand } = copy;
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-soft py-16 md:py-20">
+  <div class="container-x">
+    <div class="grid md:grid-cols-12 gap-10 md:gap-14 mb-14">
+      <div class="md:col-span-5">
+        <div class="font-display font-bold text-2xl tracking-tight mb-3">
+          Tatam<span class="text-brand-accent">IA</span><span class="text-brand-accent">.</span>
+        </div>
+        <p class="text-brand-fg-muted text-base mb-6 max-w-sm leading-relaxed">
+          {footer.tagline}
+        </p>
+        <div class="caption-mono no-dot text-brand-accent">
+          ● {brand.signature.toUpperCase()}
+        </div>
+      </div>
+
+      {footer.columns.map((col) => (
+        <nav class="md:col-span-3">
+          <div class="caption-mono mb-5">{col.heading.toUpperCase()}</div>
+          <ul class="space-y-3">
+            {col.links.map((link) => (
+              <li>
+                <a
+                  href={link.href}
+                  target={link.external ? '_blank' : undefined}
+                  rel={link.external ? 'noopener' : undefined}
+                  class="text-brand-fg-soft hover:text-brand-fg transition-colors"
+                >
+                  {link.text}
+                  {link.external && <span class="text-brand-fg-muted ml-1">↗</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))}
+    </div>
+
+    <div class="pt-8 border-t border-soft flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+      <p class="caption-mono">{footer.copyright}</p>
+      <p class="caption-mono">v0.1 · {brand.domain}</p>
+    </div>
+  </div>
+</footer>

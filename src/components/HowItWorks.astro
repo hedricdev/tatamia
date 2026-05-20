@@ -1,0 +1,29 @@
+---
+import copy from '../content/copy.json';
+const { how_it_works } = copy;
+---
+
+<section id="how-it-works" class="dark-block">
+  <div class="container-x section">
+    <div class="max-w-4xl mb-16 md:mb-20">
+      <div class="caption-mono eyebrow mb-8 !text-brand-accent">
+        <span class="!text-brand-accent">{how_it_works.eyebrow.toUpperCase()}</span>
+      </div>
+      <h2 class="h-section text-brand-bg">
+        {how_it_works.heading}<span class="text-brand-accent">{how_it_works.heading_dot}</span>
+      </h2>
+    </div>
+
+    <ol class="grid md:grid-cols-3 gap-px bg-brand-bg/10 border border-brand-bg/10 rounded-lg overflow-hidden">
+      {how_it_works.steps.map((step) => (
+        <li class="bg-brand-fg p-8 md:p-10 flex flex-col gap-6">
+          <span class="font-mono text-xs tracking-widest text-brand-accent">
+            STEP {step.num}
+          </span>
+          <h3 class="h-sub text-brand-bg">{step.title}</h3>
+          <p class="text-brand-bg/75 text-base leading-relaxed">{step.body}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

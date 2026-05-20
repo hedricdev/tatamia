@@ -1,0 +1,35 @@
+---
+import copy from '../content/copy.json';
+const { solution } = copy;
+---
+
+<section id="solution" class="container-x section border-t border-soft">
+  <div class="max-w-4xl mb-16 md:mb-20">
+    <div class="eyebrow mb-8">{solution.eyebrow}</div>
+
+    <h2 class="h-section mb-10">
+      {solution.heading_part_1}<span class="text-brand-accent">{solution.heading_dot}</span>
+    </h2>
+
+    <p class="body-lg">
+      {solution.subhead}
+    </p>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4">
+    {solution.capabilities.map((cap, i) => (
+      <article class="card group">
+        <div class="flex items-baseline justify-between mb-6 pb-4 border-b border-soft">
+          <span class="font-mono text-xs tracking-widest text-brand-accent">
+            {cap.label}
+          </span>
+          <span class="font-mono text-xs text-brand-fg-muted tracking-wider">
+            {String(i + 1).padStart(2, '0')} / 04
+          </span>
+        </div>
+        <h3 class="h-sub mb-4">{cap.title}</h3>
+        <p class="body">{cap.body}</p>
+      </article>
+    ))}
+  </div>
+</section>

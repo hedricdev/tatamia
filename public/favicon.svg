@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TatamIA favicon">
+  <title>TatamIA — favicon</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&amp;display=swap');
+      .fav { font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; }
+    </style>
+  </defs>
+  <rect width="64" height="64" fill="#141414" rx="6"/>
+  <text x="32" y="46" class="fav" font-size="42" letter-spacing="-1.6" text-anchor="middle">
+    <tspan fill="#F8F8F6">t</tspan><tspan fill="#D63838">IA</tspan>
+  </text>
+</svg>
